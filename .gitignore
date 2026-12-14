@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+logs/
+reports/
+state/
+data/outbox/
+data/state/
+*.db-wal
+*.db-shm
+*.keystore
+android/.ks.pass
+android/build/
+android/egx33-app.apk
+android/*.idsig
